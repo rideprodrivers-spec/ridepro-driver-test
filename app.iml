@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.linked.project.id=":app" external.linked.project.path="$MODULE_DIR$" external.root.project.path="$MODULE_DIR$/.." external.system.id="GRADLE" type="JAVA_MODULE" version="4">
+  <component name="FacetManager">
+    <facet type="android-gradle" name="Android-Gradle">
+      <configuration>
+        <option name="GRADLE_PROJECT_PATH" value=":app" />
+        <option name="LAST_SUCCESSFUL_SYNC_AGP_VERSION" />
+        <option name="LAST_KNOWN_AGP_VERSION" />
+      </configuration>
+    </facet>
+    <facet type="android" name="Android">
+      <configuration>
+        <option name="SELECTED_BUILD_VARIANT" value="debug" />
+        <option name="ASSEMBLE_TASK_NAME" value="assembleDebug" />
+        <option name="COMPILE_JAVA_TASK_NAME" value="compileDebugSources" />
+        <afterSyncTasks>
+          <task>generateDebugSources</task>
+        </afterSyncTasks>
+        <option name="ALLOW_USER_CONFIGURATION" value="false" />
+        <option name="MANIFEST_FILE_RELATIVE_PATH" value="/src/main/AndroidManifest.xml" />
+        <option name="RES_FOLDER_RELATIVE_PATH" value="/src/main/res" />
+        <option name="RES_FOLDERS_RELATIVE_PATH" value="file://$MODULE_DIR$/src/main/res" />
+        <option name="ASSETS_FOLDER_RELATIVE_PATH" value="/src/main/assets" />
+      </configuration>
+    </facet>
+    <facet type="kotlin-language" name="Kotlin">
+      <configuration version="3" platform="JVM 1.6" allPlatforms="JVM [1.6]" useProjectSettings="false">
+        <compilerSettings />
+        <compilerArguments>
+          <option name="destination" value="$MODULE_DIR$/build/tmp/kotlin-classes/debug" />
+          <option name="classpath" value="$USER_HOME$/.gradle/caches/transforms-1/files-1.1/multidex-2.0.0.aar/c0b2acaa0983fbe7c143ae1f2502d055/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/stfalcon-imageviewer-0.1.0.aar/bb976c22c7c4b86cde4880be13808d79/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/pingplacepicker-1.0.4.aar/54280f5b14ec1f55a2ad596123a30f02/jars/classes.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk8/1.3.31/21edc5a6b2e39bc4dc2860346fd778e27503d6cb/kotlin-stdlib-jdk8-1.3.31.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk7/1.3.31/e652770b6416c6d85934086899ffed3eccd35813/kotlin-stdlib-jdk7-1.3.31.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-fab-reveal-menu-1.0.3.aar/a8cf023a62149188c640aa1070b2c4af/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-places-1.1.0.aar/56d6ef4a493222a25c1fd2fb6722a227/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-frescoimageviewer-0.5.0.aar/46e8f2197759b47ad42493ee8d6eeec5/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-singledateandtimepicker-2.1.4.aar/155e07e6aaa29edb2e78f3622a390230/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-dexter-5.0.0.aar/4d1dd79f04afe6019a1d39a7acdaf0b1/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-koin-android-viewmodel-2.0.0-rc-2.aar/cf36a641a3a01fd7f065f400b0b96afd/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-koin-android-scope-2.0.0-rc-2.aar/73077b4bbdc1880f31bf0ceb8a9c5b37/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/constraintlayout-2.0.0-alpha4.aar/742ab66d6ed5238b0fa012ecac54e86b/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/material-1.1.0-alpha05.aar/773c8e68e9f580cc635e49beb4624f3b/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/PhotoView-2.2.0.aar/bb88ad5848eab9fe0369411d4cc48aee/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/appcompat-1.1.0-alpha04.aar/d4fd54de3615953effd8733f46d0abc4/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-firebase-ui-database-4.3.2.aar/d5ab06bee2fdd399a6a7d3fcd6380d67/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-firebase-database-16.1.0.aar/a5c94ba9eeaf855bd870d7b38865b07f/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-firebase-auth-16.1.0.aar/7a5cd27a067664fa0064b244099e27ea/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-play-services-nearby-16.0.0.aar/931a423b988eb3422389c1838ecd553f/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-play-services-location-16.0.0.aar/afe9c9c0b0b93f8420d3fb89da7c987c/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-play-services-places-16.0.0.aar/08232130017997c2493a425daf4c9a2a/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-firebase-messaging-17.6.0.aar/4954adf6f05ba12cdb4d659ddbbce1a1/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-firebase-storage-16.1.0.aar/b1308d291fb8f2e8477cc3ffe23d413d/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-firebase-auth-interop-16.0.1.aar/ab189296d90ffc5c236ba98f90695491/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/firebase-core-16.0.8.aar/ec19a5bdffad6859cbe40cd8a3c5d857/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/firebase-analytics-16.4.0.aar/e6cb3eeb4da2c9cafa74239cc65a16b5/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-play-services-measurement-api-16.4.0.aar/fb9629b09db2fef0fb91991a86881607/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-firebase-iid-17.1.2.aar/1411f3801e3bba4221b466c823f4c160/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-firebase-common-16.1.0.aar/ef73dbe12175245dd3cb78d7aa26de0a/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/play-services-flags-16.0.1.aar/e3127c774fa933f7104017beb5f48746/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-play-services-clearcut-16.0.0.aar/5b69f66f9e854f8a691530f406c30f45/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-play-services-maps-16.1.0.aar/3b8733f0a2e4e7b03574681572120393/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-play-services-phenotype-16.0.0.aar/84b56fd4af97cc01fc4d87d0ee691c50/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-firebase-iid-interop-16.0.1.aar/abf5a4fbb9331fca9d8d66938bc993f9/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-play-services-base-16.1.0.aar/e024197d087e4ba7824eaca63d85978c/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-play-services-tasks-16.0.1.aar/8178696c364a939d5d6bc64ddbc0e8c0/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/play-services-places-placereport-16.0.0.aar/f484006f09e57c207f3af30474d8c4ce/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-firebase-measurement-connector-17.0.1.aar/40036afd4e9b45b9f4b954d043ef6e08/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-play-services-measurement-16.4.0.aar/580c5c5cb45e045d878fba8bec50cab3/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-play-services-measurement-sdk-16.4.0.aar/d8346ec562b2a9eee01a6f7386483844/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-play-services-measurement-impl-16.4.0.aar/384ae3ed36481b0184e9d696bd96c76b/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-play-services-stats-16.0.1.aar/ce87140f5b07614c2469360babd00a19/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-play-services-measurement-sdk-api-16.4.0.aar/592239af4f563b71424652fcedb1e5b8/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-play-services-measurement-base-16.4.0.aar/78988881bb7959a85c28ace406c9e44b/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-play-services-ads-identifier-16.0.0.aar/76bd80ab1d2ab6760cf405933003b87d/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-play-services-basement-16.2.0.aar/eb697aedadcbf586189d1c1b67681b5b/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/legacy-support-v4-1.0.0.aar/9498b91764d89751dfca106ff00ae54a/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-circularimageview-3.2.0.aar/8581cab2a840b130aa426d7011732174/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/butterknife-10.1.0.aar/1bfde8ce3a393cc512d66924a82e2988/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-glide-4.9.0.aar/e7e4bb1bf8b45e488c7d47c7d5b621c3/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/gson-2.8.5.jar/72f7651c7bb52f8f248f08305fddfe93/jetified-gson-2.8.5.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/crashlytics-2.9.9.aar/1167601ebb04d23f291ac2d0281ae05f/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/guava-27.0.1-android.jar/e2b5feb5f6a9ee87f912711fde4b919c/jetified-guava-27.0.1-android.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-fresco-1.13.0.aar/eb97bde65283bbc2a1261f339183fff5/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jsoup-1.8.3.jar/07aca9eb92c0dc357542f765a0f58fd3/jetified-jsoup-1.8.3.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-android-extensions-runtime/1.3.31/721b62ccbafe51a284ca0d1c5dcfdce8cedd4255/kotlin-android-extensions-runtime-1.3.31.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/core-ktx-1.1.0-alpha05.aar/173947d1f1fedb5dd570066682e82d5e/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/anko-commons-0.10.8.aar/9a3d9dff8e2be7cca05db5b4278c5534/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-commons-base-0.10.8.aar/16d33ad3d473754f60c86746dbbdd0c7/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/koin-android-2.0.0-rc-2.aar/487e8bdc5f886dd38b9eb2d47b6b7c31/jars/classes.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/org.koin/koin-core/2.0.0-rc-2/6e7252da22eed6c2987318a7249064740024e730/koin-core-2.0.0-rc-2.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/1.3.31/11289d20fd95ae219333f3456072be9f081c30cc/kotlin-stdlib-1.3.31.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/legacy-support-core-ui-1.0.0.aar/a1f5179e6b674b72f1422ec8ba29eaec/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/legacy-support-core-utils-1.0.0.aar/f92c6af29b5d7b884e13a74955b1d4df/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/transition-1.0.1.aar/b67e5ea68d150b941335ad37708fd598/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/media-1.0.0.aar/d6d7fefae6534f69a444b5c3a5a85dc4/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/cardview-1.0.0.aar/00c66e3d148e82066ca7740e02fae94b/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/recyclerview-1.1.0-alpha01.aar/04ba3d35345353d2ddb140fa7256b4d8/jars/classes.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-common-java8/2.1.0-alpha04/cd3478503da69b1a7e0319bd2d1389943db9b364/lifecycle-common-java8-2.1.0-alpha04.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/lifecycle-extensions-2.1.0-alpha04.aar/8426a8f27ce8597de0c8da97f3edbfa8/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/fragment-1.1.0-alpha06.aar/fc1eb0495a3d8b740f2b7fe8b40bec16/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/viewpager-1.0.0.aar/3cf7430ff8253bae5d6d20dc7611579b/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/loader-1.0.0.aar/6e497b0b818a9357aab362707043071c/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/coordinatorlayout-1.1.0-alpha01.aar/9dc288a5c48cca402443a658592a872f/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/drawerlayout-1.0.0.aar/33a9b9876edd7c5c4985c5c40eeb8eeb/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/slidingpanelayout-1.0.0.aar/45bd2004c239a02a54a34606c0b550b6/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/customview-1.0.0.aar/5aa35f2a5c7ed5f49a3226244653b177/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/swiperefreshlayout-1.0.0.aar/d5a94bfcffc12886403da99043b942cd/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/appcompat-resources-1.1.0-alpha04.aar/6c52db47fe204bf0a19084511af2708c/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/vectordrawable-animated-1.1.0-alpha01.aar/a015abeaead6f87d3bf5346701ec38c8/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/interpolator-1.0.0.aar/96cc780238bc52f1ad68a5821e844374/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/asynclayoutinflater-1.0.0.aar/edbcf31988699f23ef8b4e069f2ce7d9/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/cursoradapter-1.0.0.aar/b4efb0f3a126727d5caba2c7ed61793d/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/documentfile-1.0.0.aar/8838ff1ffc05bcf78586884615ab22ae/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/localbroadcastmanager-1.0.0.aar/07203e16608ab7234c7bd3e929a8a276/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/print-1.0.0.aar/177f84e2ff555a794b50fcb0604c6503/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/butterknife-runtime-10.1.0.aar/7cae61818bead232e66088e66e29478b/jars/classes.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/com.jakewharton/butterknife-annotations/10.1.0/89dab5253ba211632332dec50afacce52864500e/butterknife-annotations-10.1.0.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/vectordrawable-1.1.0-alpha01.aar/78b94e3d1081e38fe1a677a794a5db4d/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/activity-1.0.0-alpha06.aar/729ab556be9bdf468f3a285d192d6518/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/core-1.1.0-alpha05.aar/7dbc249015aee10876e9fc862d882ce5/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-firebase-ui-common-4.3.2.aar/3ea4dc9787729a8c0e2a9b9a14d61d83/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/lifecycle-process-2.1.0-alpha04.aar/43a458d0019e05743553c4e81a353db3/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/lifecycle-service-2.1.0-alpha04.aar/62ae30f149bf53b9690307156dd2dcb6/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/lifecycle-runtime-2.1.0-alpha04.aar/ffa7fc95ffe6d547e3b96814de2302ab/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/lifecycle-viewmodel-2.1.0-alpha04.aar/065b2e13e2870a35b85c6dff7a7ad80c/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/lifecycle-livedata-2.1.0-alpha04.aar/0fae67af9ba92e151e1fa710cd7a64b1/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/lifecycle-livedata-core-2.1.0-alpha04.aar/27600a6dc645d21217e8df63d1ab2d0f/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/core-runtime-2.1.0-alpha01.aar/c1007856cad46ac67c849cca4db788ee/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/savedstate-1.0.0-alpha02.aar/b0a4a58c6de60a679afd451352d171db/jars/classes.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/androidx.arch.core/core-common/2.1.0-alpha01/52a1b1ca4523c8544b052af470485100183a4303/core-common-2.1.0-alpha01.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-common/2.1.0-alpha04/c67e7807d9cd6c329b9d0218b2ec4e505dd340b7/lifecycle-common-2.1.0-alpha04.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-picasso-2.71828.aar/2cc5db7c3878d1b330333f018fa0adf8/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/exifinterface-1.0.0-rc01.aar/268663537a1865641023b3c4b2cc3612/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/versionedparcelable-1.1.0-alpha02.aar/505a1fb8aa1541fd3a57b84b696f7c02/jars/classes.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/androidx.concurrent/concurrent-futures/1.0.0-alpha02/b4a4a1ada5a1ba3f8df9f9e6384a0a404ccc48cb/concurrent-futures-1.0.0-alpha02.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/androidx.collection/collection/1.1.0-beta01/1f27220b47669781457de0d600849a5de0e89909/collection-1.1.0-beta01.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-gifdecoder-4.9.0.aar/64b1c416c5e8f03f8afe20da034f6d28/jars/classes.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/androidx.annotation/annotation/1.1.0-beta01/e3a6fb2f40e3a3842e6b7472628ba4ce416ea4c8/annotation-1.1.0-beta01.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/androidx.constraintlayout/constraintlayout-solver/2.0.0-alpha4/51db6ff9ce89f2e0a51f51a64635c3fc4330d1db/constraintlayout-solver-2.0.0-alpha4.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/arcanimator-1.0.0.aar/13c96d5ca64fe3b79382441d65bd3d6c/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/CircularReveal-1.3.1.aar/4178b8b994e9eabe3b236403c2ab4752/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/firebase-database-collection-16.0.1.aar/a241c58eb1cdc7b82d64c6fa47910b0a/jars/classes.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/com.github.bumptech.glide/disklrucache/4.9.0/cbb185635e8f265d6391c7d43118d3856574dc3a/disklrucache-4.9.0.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/com.github.bumptech.glide/annotations/4.9.0/ccdd6bc8b4f3c001fbddec29ecddd515a13203c4/annotations-4.9.0.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/crashlytics-core-2.6.8.aar/e559a72e04c0daa905b2ae8ff25fcc8a/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-answers-1.4.7.aar/304ce738e4c8bf2e39519542a28223c2/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/fabric-1.4.8.aar/6a88b6e565683aa11ba50577cf4aafb1/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/beta-1.2.10.aar/0b3ba35677eb7eb58d3c75c60740c62f/jars/classes.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/com.google.guava/failureaccess/1.0.1/1dcf1de382a0bf95a3d8b0849546c88bac1292c9/failureaccess-1.0.1.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/com.google.guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/b421526c5f297295adef1c886e5246c39d4ac629/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/com.google.code.findbugs/jsr305/3.0.2/25ea2e8b0c338a877313bd4672d3fe056ea78f0d/jsr305-3.0.2.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/org.checkerframework/checker-compat-qual/2.5.2/dc0b20906c9e4b9724af29d11604efa574066892/checker-compat-qual-2.5.2.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/error_prone_annotations-2.2.0.jar/193792d6b2721bbd4b74dc9d4d721559/jetified-error_prone_annotations-2.2.0.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/com.google.j2objc/j2objc-annotations/1.1/ed28ded51a8b1c6b112568def5f4b455e6809019/j2objc-annotations-1.1.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/org.codehaus.mojo/animal-sniffer-annotations/1.17/f97ce6decaea32b36101e37979f8b647f00681fb/animal-sniffer-annotations-1.17.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-volley-1.1.1.aar/b56b73f8303e9285cbf214ffbd4316bd/jars/classes.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/com.google.auto.value/auto-value-annotations/1.6.2/ed193d86e0af90cc2342aedbe73c5d86b03fa09b/auto-value-annotations-1.6.2.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-photodraweeview-1.1.0.aar/47ca8ddf8f5a9c21fe096af64834511f/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-drawee-1.13.0.aar/29eeb87845554ea65e123449300914ad/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/nativeimagefilters-1.13.0.aar/1f926baea9075e211e96c73da5621541/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-imagepipeline-1.13.0.aar/dba3f74195cb1bf18b13faa2dfbf16c3/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/nativeimagetranscoder-1.13.0.aar/98fd185456bbcd0295a272ccc90135cb/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-imagepipeline-base-1.13.0.aar/086b47ae57a43d6d29dc8e3a9a225128/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/jetified-fbcore-1.13.0.aar/6c61e6b49abf6b6c0872eb6561a19867/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/soloader-0.6.0.aar/89031b018a8b8c18ed67c170423c3603/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/rxandroid-2.1.0.aar/0db869255bcb4ca4d194bcfb8a4a28ec/jars/classes.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/adapter-rxjava2-2.5.0.jar/e9bf48860b5b01d8dac7df7f34b301fb/jetified-adapter-rxjava2-2.5.0.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/io.reactivex.rxjava2/rxjava/2.2.4/16ae5ef44181829f8f52caf61f131af9dfa3064a/rxjava-2.2.4.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/converter-moshi-2.5.0.jar/358aceb19623ef668298f3b2f4ebbb19/jetified-converter-moshi-2.5.0.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/moshi-1.8.0.jar/91aef253011dbd7f67190e0e1c62bf55/jetified-moshi-1.8.0.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/retrofit-2.5.0.jar/01cfe40e424723afb7d8f136ebf8c8dc/jetified-retrofit-2.5.0.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/logging-interceptor-3.14.1.jar/467718411354f642ac6d0aba0f0e809c/jetified-logging-interceptor-3.14.1.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/material-colors-1.1.0.aar/bab4642044ffd8c6e3bd09e9dd73db4c/jars/classes.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-common/1.3.31/20c34a04ea25cb1ef0139598bd67c764562cb170/kotlin-stdlib-common-1.3.31.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/13.0/919f0dfe192fb4e063e7dacadee7f8bb9a2672a9/annotations-13.0.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/library-2.4.0.jar/c9f890fd0862e372da443b5ed7b7efd9/jetified-library-2.4.0.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/com.parse.bolts/bolts-tasks/1.4.0/d85884acf6810a3bbbecb587f239005cbc846dc4/bolts-tasks-1.4.0.jar:/Users/Gaurav/.gradle/caches/modules-2/files-2.1/org.reactivestreams/reactive-streams/1.0.2/323964c36556eb0e6209f65c1cef72b53b461ab8/reactive-streams-1.0.2.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/okhttp-3.14.1.jar/7d4c6de071d7c2c2f3bb2e6cdbbaf5eb/jetified-okhttp-3.14.1.jar:/Users/Gaurav/.gradle/caches/transforms-1/files-1.1/okio-1.17.2.jar/c303de3fe93ff37bdd6ebc64c82410af/jetified-okio-1.17.2.jar:/Users/Gaurav/Library/Android/sdk/platforms/android-28/android.jar" />
+          <option name="noStdlib" value="true" />
+          <option name="noReflect" value="true" />
+          <option name="moduleName" value="app_debug" />
+          <option name="languageVersion" value="1.2" />
+          <option name="apiVersion" value="1.2" />
+          <option name="pluginOptions">
+            <array>
+              <option value="plugin:org.jetbrains.kotlin.android:experimental=false" />
+              <option value="plugin:org.jetbrains.kotlin.android:enabled=true" />
+              <option value="plugin:org.jetbrains.kotlin.android:defaultCacheImplementation=hashMap" />
+            </array>
+          </option>
+          <option name="pluginClasspaths">
+            <array>
+              <option value="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-android-extensions/1.2.71/bda3ee49317ef7a1e8058de61f91abe94c015538/kotlin-android-extensions-1.2.71.jar" />
+            </array>
+          </option>
+        </compilerArguments>
+      </configuration>
+    </facet>
+  </component>
+  <component name="NewModuleRootManager" LANGUAGE_LEVEL="JDK_1_8">
+    <output url="file://$MODULE_DIR$/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes" />
+    <output-test url="file://$MODULE_DIR$/build/intermediates/javac/debugUnitTest/compileDebugUnitTestJavaWithJavac/classes" />
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/source/r2/debug" isTestSource="false" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/source/kapt/debug" isTestSource="false" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/source/apt/debug" isTestSource="false" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/not_namespaced_r_class_sources/debug/processDebugResources/r" isTestSource="false" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/source/aidl/debug" isTestSource="false" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/source/buildConfig/debug" isTestSource="false" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/source/rs/debug" isTestSource="false" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/source/kaptKotlin/debug" isTestSource="false" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/res/google-services/debug" type="java-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/fabric/res/debug" type="java-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/res/rs/debug" type="java-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/res/resValues/debug" type="java-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/source/kapt/debugAndroidTest" isTestSource="true" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/source/apt/androidTest/debug" isTestSource="true" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/not_namespaced_r_class_sources/debugAndroidTest/processDebugAndroidTestResources/r" isTestSource="true" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/source/aidl/androidTest/debug" isTestSource="true" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/source/buildConfig/androidTest/debug" isTestSource="true" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/source/rs/androidTest/debug" isTestSource="true" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/res/rs/androidTest/debug" type="java-test-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/res/resValues/androidTest/debug" type="java-test-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/source/kapt/debugUnitTest" isTestSource="true" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/build/generated/source/apt/test/debug" isTestSource="true" generated="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/debug/res" type="java-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/debug/resources" type="java-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/debug/assets" type="java-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/debug/aidl" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/debug/java" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/debug/rs" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/debug/shaders" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/testDebug/res" type="java-test-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/testDebug/resources" type="java-test-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/testDebug/assets" type="java-test-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/testDebug/aidl" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/testDebug/java" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/testDebug/rs" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/testDebug/shaders" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/androidTestDebug/res" type="java-test-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/androidTestDebug/resources" type="java-test-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/androidTestDebug/assets" type="java-test-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/androidTestDebug/aidl" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/androidTestDebug/java" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/androidTestDebug/rs" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/androidTestDebug/shaders" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/main/res" type="java-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/main/resources" type="java-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/main/assets" type="java-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/main/aidl" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/main/java" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/main/rs" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/main/shaders" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/androidTest/res" type="java-test-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/androidTest/resources" type="java-test-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/androidTest/assets" type="java-test-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/androidTest/aidl" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/androidTest/java" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/androidTest/rs" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/androidTest/shaders" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/test/res" type="java-test-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/test/resources" type="java-test-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/test/assets" type="java-test-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/test/aidl" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/test/java" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/test/rs" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/test/shaders" isTestSource="true" />
+      <excludeFolder url="file://$MODULE_DIR$/build/.DS_Store" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/annotation_processor_list" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/apk_list" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/blame" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/check-libraries" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/check-manifest" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/checkDebugClasspath" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/compatible_screen_manifest" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/incremental" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/instant_run_merged_manifests" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/javac" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/jniLibs" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/legacy_multidex_aapt_derived_proguard_rules" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/legacy_multidex_main_dex_list" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/lint_jar" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/merged_assets" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/merged_manifests" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/prebuild" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/processed_res" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/res" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/rs" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/shader_assets" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/shaders" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/split_list" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/symbols" />
+      <excludeFolder url="file://$MODULE_DIR$/build/intermediates/transforms" />
+      <excludeFolder url="file://$MODULE_DIR$/build/kotlin" />
+      <excludeFolder url="file://$MODULE_DIR$/build/outputs" />
+      <excludeFolder url="file://$MODULE_DIR$/build/tmp" />
+    </content>
+    <orderEntry type="jdk" jdkName="Android API 28 Platform" jdkType="Android SDK" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" name="Gradle: org.koin:koin-android-2.0.0-rc-2" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.stfalcon:stfalcon-imageviewer-0.1.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.crashlytics.sdk.android:crashlytics-core-2.6.8" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.test:monitor-1.1.2-alpha02" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.bumptech.glide:disklrucache:4.9.0@jar" level="project" />
+    <orderEntry type="library" name="Gradle: com.squareup.retrofit2:adapter-rxjava2:2.5.0@jar" level="project" />
+    <orderEntry type="library" name="Gradle: com.android.volley:volley-1.1.1" level="project" />
+    <orderEntry type="library" name="Gradle: com.mikhaellopez:circularimageview-3.2.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.firebase:firebase-core-16.0.8" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.errorprone:error_prone_annotations:2.2.0@jar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.swiperefreshlayout:swiperefreshlayout-1.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains:annotations:13.0@jar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.core:core-ktx-1.1.0-alpha05" level="project" />
+    <orderEntry type="library" name="Gradle: com.squareup.retrofit2:converter-moshi:2.5.0@jar" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.firebase:firebase-database-collection-16.0.1" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: javax.inject:javax.inject:1@jar" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.gms:play-services-nearby-16.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.firebase:firebase-database-16.1.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.firebaseui:firebase-ui-database-4.3.2" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.gms:play-services-places-placereport-16.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.interpolator:interpolator-1.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-viewmodel-2.1.0-alpha04" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.code.findbugs:jsr305:3.0.2@jar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.fragment:fragment-1.1.0-alpha06" level="project" />
+    <orderEntry type="library" name="Gradle: com.jakewharton:butterknife-10.1.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.vectordrawable:vectordrawable-animated-1.1.0-alpha01" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.firebase:firebase-common-16.1.0" level="project" />
+    <orderEntry type="library" name="Gradle: org.jsoup:jsoup:1.8.3@jar" level="project" />
+    <orderEntry type="library" name="Gradle: io.fabric.sdk.android:fabric-1.4.8" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-common:2.1.0-alpha04@jar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.asynclayoutinflater:asynclayoutinflater-1.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlin:kotlin-android-extensions-runtime:1.3.31@jar" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.guava:guava:27.0.1-android@jar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: net.sf.kxml:kxml2:2.3.0@jar" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.firebase:firebase-measurement-connector-17.0.1" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.guava:failureaccess:1.0.1@jar" level="project" />
+    <orderEntry type="library" name="Gradle: com.squareup.okhttp3:okhttp:3.14.1@jar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.multidex:multidex-2.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.code.gson:gson:2.8.5@jar" level="project" />
+    <orderEntry type="library" name="Gradle: org.koin:koin-android-viewmodel-2.0.0-rc-2" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.drawerlayout:drawerlayout-1.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.gms:play-services-measurement-impl-16.4.0" level="project" />
+    <orderEntry type="library" name="Gradle: me.relex:photodraweeview-1.1.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.constraintlayout:constraintlayout-2.0.0-alpha4" level="project" />
+    <orderEntry type="library" name="Gradle: org.reactivestreams:reactive-streams:1.0.2@jar" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.firebase:firebase-storage-16.1.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.material:material-1.1.0-alpha05" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.asyl.animation:arcanimator-1.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.stfalcon:frescoimageviewer-0.5.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.mcginty:material-colors-1.1.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.squareup.moshi:moshi:1.8.0@jar" level="project" />
+    <orderEntry type="library" name="Gradle: com.jakewharton:butterknife-annotations:10.1.0@jar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.legacy:legacy-support-core-utils-1.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.florent37:singledateandtimepicker-2.1.4" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.gms:play-services-base-16.1.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.nineoldandroids:library:2.4.0@jar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.recyclerview:recyclerview-1.1.0-alpha01" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.rtchagas:pingplacepicker-1.0.4" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.viewpager:viewpager-1.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.squareup.retrofit2:retrofit:2.5.0@jar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.hamcrest:hamcrest-core:1.3@jar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.versionedparcelable:versionedparcelable-1.1.0-alpha02" level="project" />
+    <orderEntry type="library" name="Gradle: com.facebook.fresco:nativeimagefilters-1.13.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.savedstate:savedstate-1.0.0-alpha02" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.loader:loader-1.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.bumptech.glide:gifdecoder-4.9.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.facebook.fresco:imagepipeline-1.13.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.crashlytics.sdk.android:crashlytics-2.9.9" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.gms:play-services-clearcut-16.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.anko:commons-base-0.10.8" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.gms:play-services-location-16.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-livedata-core-2.1.0-alpha04" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava@jar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.print:print-1.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.gms:play-services-places-16.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.chrisbanes:PhotoView-2.2.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.jakewharton:butterknife-runtime-10.1.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.test:runner-1.1.2-alpha02" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.gms:play-services-maps-16.1.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.slidingpanelayout:slidingpanelayout-1.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.firebase:firebase-auth-16.1.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.facebook.fresco:fbcore-1.13.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.gms:play-services-tasks-16.0.1" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.bumptech.glide:annotations:4.9.0@jar" level="project" />
+    <orderEntry type="library" name="Gradle: com.karumi:dexter-5.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.libraries.places:places-1.1.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.firebase:firebase-analytics-16.4.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.gms:play-services-measurement-base-16.4.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.gms:play-services-flags-16.0.1" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.cardview:cardview-1.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.gms:play-services-basement-16.2.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.test.espresso:espresso-core-3.2.0-alpha02" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.bumptech.glide:glide-4.9.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.arch.core:core-runtime-2.1.0-alpha01" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.squareup:javawriter:2.1.1@jar" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.anko:anko-commons-0.10.8" level="project" />
+    <orderEntry type="library" name="Gradle: com.squareup.okio:okio:1.17.2@jar" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.gms:play-services-measurement-sdk-16.4.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.test.espresso:espresso-idling-resource-3.2.0-alpha02" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-livedata-2.1.0-alpha04" level="project" />
+    <orderEntry type="library" name="Gradle: org.checkerframework:checker-compat-qual:2.5.2@jar" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.3.31@jar" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.gms:play-services-phenotype-16.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.hlab.fabrevealmenu:fab-reveal-menu-1.0.3" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.exifinterface:exifinterface-1.0.0-rc01" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.documentfile:documentfile-1.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.j2objc:j2objc-annotations:1.1@jar" level="project" />
+    <orderEntry type="library" name="Gradle: io.reactivex.rxjava2:rxandroid-2.1.0" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlin:kotlin-stdlib-common:1.3.31@jar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.annotation:annotation:1.1.0-beta01@jar" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.firebase:firebase-auth-interop-16.0.1" level="project" />
+    <orderEntry type="library" name="Gradle: com.squareup.okhttp3:logging-interceptor:3.14.1@jar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-service-2.1.0-alpha04" level="project" />
+    <orderEntry type="library" name="Gradle: com.crashlytics.sdk.android:beta-1.2.10" level="project" />
+    <orderEntry type="library" name="Gradle: com.firebaseui:firebase-ui-common-4.3.2" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.legacy:legacy-support-v4-1.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.vectordrawable:vectordrawable-1.1.0-alpha01" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-extensions-2.1.0-alpha04" level="project" />
+    <orderEntry type="library" name="Gradle: com.facebook.fresco:fresco-1.13.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.concurrent:concurrent-futures:1.0.0-alpha02@jar" level="project" />
+    <orderEntry type="library" name="Gradle: com.facebook.fresco:nativeimagetranscoder-1.13.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.facebook.fresco:imagepipeline-base-1.13.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.firebase:firebase-iid-17.1.2" level="project" />
+    <orderEntry type="library" name="Gradle: com.facebook.fresco:drawee-1.13.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.coordinatorlayout:coordinatorlayout-1.1.0-alpha01" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlin:kotlin-stdlib:1.3.31@jar" level="project" />
+    <orderEntry type="library" name="Gradle: org.koin:koin-android-scope-2.0.0-rc-2" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.gms:play-services-ads-identifier-16.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.parse.bolts:bolts-tasks:1.4.0@jar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.media:media-1.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.appcompat:appcompat-1.1.0-alpha04" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.appcompat:appcompat-resources-1.1.0-alpha04" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.gms:play-services-measurement-api-16.4.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.firebase:firebase-messaging-17.6.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.multidex:multidex-instrumentation-2.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.gms:play-services-stats-16.0.1" level="project" />
+    <orderEntry type="library" name="Gradle: com.github.ozodrukh:CircularReveal-1.3.1" level="project" />
+    <orderEntry type="library" name="Gradle: io.reactivex.rxjava2:rxjava:2.2.4@jar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.transition:transition-1.0.1" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-runtime-2.1.0-alpha04" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.auto.value:auto-value-annotations:1.6.2@jar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: junit:junit:4.12@jar" level="project" />
+    <orderEntry type="library" name="Gradle: com.facebook.soloader:soloader-0.6.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.legacy:legacy-support-core-ui-1.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.3.31@jar" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.gms:play-services-measurement-16.4.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.core:core-1.1.0-alpha05" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.constraintlayout:constraintlayout-solver:2.0.0-alpha4@jar" level="project" />
+    <orderEntry type="library" name="Gradle: org.koin:koin-core:2.0.0-rc-2@jar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-process-2.1.0-alpha04" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.firebase:firebase-iid-interop-16.0.1" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.lifecycle:lifecycle-common-java8:2.1.0-alpha04@jar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.hamcrest:hamcrest-integration:1.3@jar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.hamcrest:hamcrest-library:1.3@jar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.arch.core:core-common:2.1.0-alpha01@jar" level="project" />
+    <orderEntry type="library" name="Gradle: com.crashlytics.sdk.android:answers-1.4.7" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.customview:customview-1.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.squareup.picasso:picasso-2.71828" level="project" />
+    <orderEntry type="library" name="Gradle: org.codehaus.mojo:animal-sniffer-annotations:1.17@jar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.localbroadcastmanager:localbroadcastmanager-1.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: com.google.android.gms:play-services-measurement-sdk-api-16.4.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.cursoradapter:cursoradapter-1.0.0" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.collection:collection:1.1.0-beta01@jar" level="project" />
+    <orderEntry type="library" name="Gradle: androidx.activity:activity-1.0.0-alpha06" level="project" />
+  </component>
+</module>

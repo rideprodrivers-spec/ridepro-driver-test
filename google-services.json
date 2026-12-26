@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "144116011754",
+    "firebase_url": "https://rideprodriver.firebaseio.com",
+    "project_id": "rideprodriver",
+    "storage_bucket": "rideprodriver.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:144116011754:android:f9f43f4c8fde0474",
+        "android_client_info": {
+          "package_name": "com.felixtechlabs.rideproplus"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "144116011754-74vmdojosfh16a39g493cimggdh1lk12.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.felixtechlabs.rideproplus",
+            "certificate_hash": "d5a0d3f262c88af73c68cfa194bbeea316ae4329"
+          }
+        },
+        {
+          "client_id": "144116011754-mcl263hcd0ffip2tuk19qnpufbknthu1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzL3HJAwz19DDpcVev773B01EFcpEtzK4"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 2,
+          "other_platform_oauth_client": [
+            {
+              "client_id": "144116011754-mcl263hcd0ffip2tuk19qnpufbknthu1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
